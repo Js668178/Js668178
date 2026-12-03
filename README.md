@@ -11,7 +11,7 @@
 - **后端与数据库**：`Java` `Spring Boot` `Spring AI` `MySQL` `RESTful API` 
 - **云原生与运维**：`Linux` `OpenStack` `VMware` `服务部署与日志排障`
 - **游戏与 VR**：`Unity` `UE5` `VR内容开发` `AI辅助美术/代码生成`
-- **极客技能**：`Python` `硬件排障` `BIOS调校与超频` `DIY装机`
+- **技能**：`Python` `硬件排障` `BIOS调校与超频` `DIY装机`
 
 ---
 
