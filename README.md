@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm 罗浩铭 (Luo Haoming)
 
-<!--
-**Js668178/Js668178** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **全栈偏后端 | AI 应用探索者 | 独立游戏开发爱好者**
 
-Here are some ideas to get you started:
+一个喜欢从底层硬件折腾到上层 AI 应用的技术爱好者。目前专注于 Java 后端开发、云原生运维，并热衷于探索大模型（LLM）在实际场景中的落地，以及用 Unity/UE5 捣鼓游戏。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ 我的技术栈
+
+- **后端与数据库**：`Java` `Spring Boot` `Spring AI` `MySQL` `RESTful API` 
+- **云原生与运维**：`Linux` `OpenStack` `VMware` `服务部署与日志排障`
+- **游戏与 VR**：`Unity` `UE5` `VR内容开发` `AI辅助美术/代码生成`
+- **极客技能**：`Python` `硬件排障` `BIOS调校与超频` `DIY装机`
+
+---
+
+### 🚀 项目展示 (持续更新中...)
+
+*这里会陆续上传我折腾过的各种项目，欢迎交流！*
+
+#### 🤖 AI Agent 开发
+- **虚拟机资源智能运维 Agent**：基于 Spring AI 与 DeepSeek，结合 VMware 打造“采集—入库—分析—问答”的智能运维闭环。*(代码整理中，敬请期待)*
+
+#### 🎮 游戏与交互开发
+- **Unity / UE5 游戏项目**：结合 AI 辅助生成的资源与代码，探索原生游戏体验。*(筹备中)*
+
+
+
+---
+
+### 💡 关于我
+
+- 🖥️ 没事喜欢研究电脑硬件、DIY装机、内存超频。
+- 📷 热爱旅游拍摄与视频剪辑，偶尔写写代码。
+- 🧠 正在探索：AI 如何更好地赋能游戏开发与自动化运维。
+
+📫 **联系我**：[24181477@qq.com](mailto:24181477@qq.com)
+
+<p align="center">
+  <i>Keep exploring, keep building.</i>
+</p>
