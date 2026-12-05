@@ -1,6 +1,5 @@
 <div align="center">
-  <!-- 唯一的一张背景图，建议找一张带灰蓝冷色调的风景或几何图 -->
-  <img src="D:\图片\1.jpg" width="100%" alt="Header Background" />
+  <img src="https://github.com/user-attachments/assets/e6190cc7-b3bc-40cb-85b1-1a329609b9c9" width="100%" alt="Header Background" />
 </div>
 
 <br>
