@@ -1,7 +1,9 @@
 <div align="center">
-  
-  <!-- 动态打字机效果 -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi,+I'm+%E7%BD%97%E6%B5%A9%E9%93%AD+(Luo+Haoming);AI+%26+Backend+Developer;Game+%26+VR+Enthusiast" alt="Typing SVG" />
+
+  <!-- 背景图/头图。建议尺寸宽度 800-1000px 左右，高度 200-300px -->
+  <img src="这里填入你的背景图链接" width="100%" alt="Header Background" />
+
+  <h1>Hi, I'm 罗浩铭 (Luo Haoming)</h1>
 
   <p>
     <b>全栈偏后端 | AI 应用探索者 | 独立游戏开发爱好者 | 视频创作者</b>
@@ -10,7 +12,7 @@
     📍 广州 / 深圳 / 东莞 &nbsp;|&nbsp; 📧 <a href="mailto:24181477@qq.com">24181477@qq.com</a>
   </p>
 
-  <!-- 技术栈徽章 -->
+  <!-- 技术栈徽章 (会显示为彩色图标) -->
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,spring,mysql,linux,unity,py,git,docker&theme=light" />
   </a>
@@ -34,35 +36,35 @@
 #### 1. 🤖 虚拟机资源智能运维 Agent 系统 `(AI / 运维)`
 > 基于 Spring AI 与 DeepSeek，结合 VMware 打造“采集—入库—分析—问答”的智能运维闭环。
 - **核心技术**：`Java` `Spring Boot` `Spring AI` `MySQL` `VMware`
-- **项目亮点**：基于 `vmrun` 采集 8 项虚拟机核心指标；对接大模型完成负载分析与故障诊断；实现 5 类运维场景问答。
 - 👉 **[查看源码 (Coming Soon)]** | **[项目详细文档 (Coming Soon)]**
 
 #### 2. 🎮 Unity/UE5 游戏与交互开发 `(Game Dev)`
 > 结合 AI 辅助生成的资源与代码，探索原生游戏体验与 VR 交互内容。*(示例项目，请根据实际情况修改)*
 - **核心技术**：`Unity` `C#` `UE5` `VR`
-- **项目亮点**：使用 AI 工具辅助生成美术资源；实现了基于触摸交互的 3D 场景漫游。 
+- **项目亮点**：使用 AI 工具辅助生成美术资源； 
 - 👉 **[查看源码 (Coming Soon)]** | **[游戏演示视频 (Coming Soon)]**
 
 #### 3. 🎬 AI 影像创作 (AI Video Creation)
 > 结合 AI 技术进行旅游纪实与创意视频的剪辑与制作，探索 AIGC 在多媒体领域的边界。
 
-<!-- 这里放视频封面图。你可以把图片传到 GitHub 仓库里，或者用其他图床的链接 -->
+<!-- 视频封面图，建议宽度设置为 400-500，效果最好 -->
 <div align="left">
-  <a href="这里换成你的B站或视频链接" target="_blank">
-    <img src="这里换成你的视频封面图片链接" width="400" alt="AI 剪辑视频演示">
+  <a href="这里换成你的视频链接" target="_blank">
+    <img src="这里填入你的视频封面图链接" width="400" alt="AI 剪辑视频演示">
   </a>
 </div>
 <br>
 
 - **核心工具**：`Premiere Pro` `剪映` `Midjourney / Stable Diffusion (AI 配图)` `AI 语音/字幕生成`
 - **项目亮点**：使用 AI 工具辅助生成分镜与文案；利用 AI 自动打轴与降噪提升剪辑效率；独立完成从拍摄到后期的全流程制作。
-- 👉 **[观看我的视频作品](这里换成你的B站或视频链接)**
+- 👉 **[观看我的视频作品](这里换成你的视频链接)**
 
 ---
 
 ### 🎓 教育与认证 (Education & Certifications)
 
-- **计算机科学与技术** (本科) - 东莞城市学院 *(202X - 2027)*
+- **云计算技术与应用** (专科) - 汕头职业技术学院 *(2020 - 2023)*
+- **计算机科学与技术** (本科) - 东莞城市学院 *(2025 - 2027)*
 - 🏅 **认证**：云计算 1+X 职业技能等级证书 (初级)
 - 🛠️ **实践**：Linux 环境下 OpenStack 平台部署 / 嵌入式交互开发实训
 
