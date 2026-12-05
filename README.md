@@ -34,6 +34,7 @@
 
 这里存放我的 AI 创作与数字内容作品。
 
+
 ### 🎬 AI Video Creation
 
 使用 AI 工具探索视频创作，尝试不同的故事、镜头语言与视觉风格。
@@ -42,10 +43,14 @@
 
 | 作品 | 创作工具 | 内容 |
 |---|---|---|
-| 中世纪骑士庆功宴 | Seedance 2.5 Flash | 史诗风格 AI 视频 |
-| 待更新 | 待更新 | 更多创意实验 |
+| [中世纪骑士庆功宴](https://www.bilibili.com/video/BV1VdCwzREDv/) | Seedance 2.5 Flash | 史诗风格 AI 视频 |
+
+**🎥 [点击观看：中世纪骑士庆功宴（Bilibili）](https://www.bilibili.com/video/BV1VdCwzREDv/)**
+
+这是我的第一件 AI 视频创作作品，以中世纪欧洲城堡宴会为主题，记录一次 AI 视频生成与创作实践。
 
 > 未来会持续添加 AI 短片、动漫、真人短剧与制作记录。
+
 
 ### 🎨 AI Image & Visual Experiments
 
