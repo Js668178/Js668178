@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,50:49318A,100:9275E8&height=220&section=header&text=PERSONAL%20DIGITAL%20SPACE&fontSize=35&fontColor=FFFFFF&fontAlignY=38&desc=Build%20Software%20%7C%20Explore%20AI%20%7C%20Create%20Something&descAlignY=60&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17132B,50:49318A,100:9275E8&height=220&section=header&text=PERSONAL%20DIGITAL%20SPACE&fontSize=35&fontColor=FFFFFF&fontAlignY=38&desc=Keep%20Learning%20%7C%20Keep%20Building%20%7C%20Keep%20Innovating&descAlignY=60&descSize=14" width="100%"/>
 
 # Hi, I'm Luo Haoming 👋
 
-### Java Backend Developer · AI Application Explorer
+### Backend Development · Operations · Game Development
 
 探索技术的边界，记录每一次创造。
+
+**Stay Curious. Keep Learning. Keep Creating.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Js668178-181717?style=for-the-badge&logo=github)](https://github.com/Js668178)
 
@@ -18,73 +20,93 @@
 
 你好，我是 **罗浩铭（Luo Haoming）**。
 
-一名专注于 Java 后端开发，同时探索 AI 应用开发的开发者。
+一名热爱技术、喜欢探索和创造的开发者。
 
-我喜欢研究技术，也喜欢把想法变成真正可运行的项目。
+目前主要专注于三个方向：
 
-目前主要关注：
+- 💻 **Backend Development** — 后端开发与软件工程
+- ☁️ **Operations & Infrastructure** — 运维管理与基础设施
+- 🎮 **Game Development** — 游戏开发与交互设计
 
-- 💻 Java 后端开发
-- 🤖 AI 应用与 Agent 技术
-- ☁️ Linux 与基础设施
-- 🎮 游戏开发与数字创作
+我喜欢探索不同领域的技术，也乐于将不同技术结合起来，创造新的可能性。
 
-我希望不仅能够编写代码，也能够理解系统架构、分析技术问题、完成测试与部署，逐步建立完整的软件工程能力。
+对我而言，技术学习不是简单地掌握工具，而是理解原理、解决问题，并将知识转化为实际成果。
 
 ---
 
-## ◈ TECH STACK
+## ◈ DEVELOPMENT FIELDS
 
-### 01. CORE TECHNOLOGIES
+### 01 · BACKEND DEVELOPMENT
 
-核心技术方向
+**构建可靠、可维护的软件系统。**
 
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+主要技术：
 
-重点实践：
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+关注方向：
 
 - Java 面向对象编程
 - Spring Boot 后端应用开发
-- RESTful API 设计与实现
-- MySQL 数据库设计与操作
-- 后端业务逻辑与异常处理
-- 项目测试与调试
+- RESTful API 设计
+- 数据库设计与数据管理
+- 系统架构与业务逻辑
+- 软件测试与调试
 
-### 02. AI APPLICATION DEVELOPMENT
+### 02 · OPERATIONS & INFRASTRUCTURE
 
-重点发展方向
+**探索服务器、虚拟化与系统运维技术。**
 
-<p>
-<img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agent-8B5CF6?style=for-the-badge"/>
-</p>
+主要技术：
 
-探索方向：
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
 
-- 大语言模型接入
-- AI 应用开发
-- Agent 工具调用
-- 智能任务处理
-- AI 与传统后端系统结合
+关注方向：
 
-### 03. FAMILIAR WITH & EXPLORING
+- Linux 系统管理
+- Ubuntu Server 环境配置
+- VMware 虚拟化技术
+- 服务器运行与维护
+- 系统资源监控
+- 故障分析与排查
 
-接触、学习与实践过的技术
+### 03 · GAME DEVELOPMENT
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unity-FFFFFF?style=flat-square&logo=unity&logoColor=black"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Unreal_Engine-313131?style=flat-square&logo=unrealengine&logoColor=white"/>
-</p>
+**将创意转化为可交互的数字世界。**
+
+主要技术：
+
+![Unity](https://img.shields.io/badge/Unity-FFFFFF?style=flat-square&logo=unity&logoColor=black)
+![CSharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+
+持续探索：
+
+- Unity 游戏开发
+- C# 游戏逻辑
+- 角色控制与动画
+- 场景设计与交互
+- UI 系统
+- UE5 与实时 3D 技术
+
+---
+
+## ◈ TECH EXPLORATION
+
+除了当前三个主要方向，我也持续关注新技术的发展。
+
+正在探索：
+
+- Python 编程实践
+- Spring AI
+- DeepSeek
+- AI Agent
+- AI 辅助软件开发
+
+我相信不同技术领域之间存在很多值得探索的结合点。
 
 ---
 
@@ -94,19 +116,19 @@
 
 **Java · Spring Boot · Spring AI · DeepSeek · VMware · MySQL**
 
-一个探索 AI 与虚拟化技术结合的智能运维项目。
+一个结合后端开发、系统运维与 AI 技术的探索性项目。
 
 希望通过 AI Agent，让用户能够使用自然语言了解虚拟机运行状态，并辅助分析潜在问题。
 
-**Core Features**
+**Project Goals**
 
 - 📊 虚拟机 CPU、内存等资源指标采集
 - 🗄️ 监控数据存储与管理
 - 🔍 系统负载分析与异常诊断
-- 🧠 大语言模型辅助故障分析
+- 🧠 AI 辅助故障分析
 - 🤖 Agent 工具调用与自然语言交互
 
-**Architecture**
+**Architecture Concept**
 
 `VMware → Metrics Collection → MySQL → Analysis → AI Agent`
 
@@ -114,60 +136,47 @@
 
 ---
 
-## ◈ CREATIVE INTERESTS
+## ◈ LEARNING & INNOVATION
 
-技术不仅是解决问题的工具，也是创造力的延伸。
+### Never Stop Exploring.
 
-- 🎨 AI Image Generation & Visual Design
-- 🎮 Unity Game Development
-- 🎬 Digital Content Creation
+我始终相信，技术领域没有绝对的终点。
 
-探索技术与创意的结合，尝试不同的数字创作方式。
+新的技术、新的工具、新的开发方式，都值得保持开放的心态去学习和探索。
 
----
+我的学习理念：
 
-## ◈ ENGINEERING PHILOSOPHY
-
-我相信好的软件不仅仅是能够运行，还应该容易理解、测试、维护和扩展。
-
-我的工程学习方向：
-
-| Stage | Focus |
+| Principle | Description |
 |:---|:---|
-| 01 | Requirements Analysis |
-| 02 | System Architecture |
-| 03 | Code Implementation |
-| 04 | Testing & Debugging |
-| 05 | Deployment |
-| 06 | Continuous Improvement |
+| Curiosity | 保持好奇，主动探索未知领域 |
+| Learning | 持续学习，不断拓展技术边界 |
+| Practice | 通过实际项目验证所学知识 |
+| Innovation | 尝试新的思路，探索技术的更多可能 |
+| Reflection | 总结经验，不断改进自己的能力 |
 
-我也会使用 AI 辅助开发，但始终希望自己能够理解代码、判断架构、发现问题并验证结果。
+我也会使用 AI 辅助开发，但始终坚持理解代码、判断架构、验证结果。
 
 **AI should amplify human creativity, not replace human thinking.**
 
 ---
 
-## ◈ KNOWLEDGE & NOTES
+## ◈ ENGINEERING PHILOSOPHY
 
-记录学习过程，也记录解决问题的方法。
+我希望自己不仅能够实现功能，还能够理解软件背后的工程思想。
 
-- Java & Spring Boot
-- Software Architecture
-- AI Application Development
-- Linux & Infrastructure
-- Database Design
-- Testing & Debugging
-- Project Development Logs
+从需求分析、系统设计，到代码实现、测试、部署与维护。
+
+让每一次开发都成为一次真正的学习和成长。
 
 ---
 
 ## ◈ WHAT'S NEXT
 
-- 🚀 深入学习 Java 后端工程实践
-- 🤖 推进虚拟机智能运维 Agent
-- 🧠 探索 AI Agent 与工具调用
-- 🏗️ 积累完整的软件工程项目
-- 🎮 持续探索游戏开发与数字创作
+- 🚀 深入学习现代 Java 后端开发
+- ☁️ 持续探索 Linux 与服务器运维
+- 🎮 推进 Unity 游戏开发实践
+- 🤖 探索 AI 与传统软件系统的结合
+- 🏗️ 积累完整、可运行的软件工程项目
 
 ---
 
@@ -183,7 +192,7 @@
 
 ### Ideas become projects. Projects become creations.
 
-**Keep Learning. Keep Building. Keep Exploring.**
+**Stay Curious · Keep Learning · Keep Innovating**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9275E8,50:49318A,100:17132B&height=120&section=footer" width="100%"/>
 
